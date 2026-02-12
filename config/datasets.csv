@@ -1,0 +1,10 @@
+dataset_name,description,domain,tags,sla_time,criticality,source_system,refresh_frequency
+securities.csv,"Security master with instrument identifiers and attributes",market_data,"raw,book-of-record,bcbs239-critical",06:00,critical,Bloomberg,daily-refresh
+market_data.csv,"End of day prices and market metrics",market_data,"raw,eod,bcbs239-critical",18:30,critical,Bloomberg,daily-refresh
+positions.csv,"Daily position snapshot by fund and security",investment,"raw,book-of-record,bcbs239-critical",18:00,critical,OMS,daily-refresh
+trades.csv,"Trade executions and order fills",trading,"raw,bcbs239-critical",real-time,critical,OMS,real-time
+counterparties.csv,"Counterparty master with risk ratings and limits",trading,"raw,book-of-record,bcbs239-critical",06:00,high,CRM,daily-refresh
+enriched_positions.csv,"Positions enriched with security details and market values",investment,"derived,eod,validated",19:00,critical,ETL Pipeline,daily-refresh
+daily_pnl.csv,"Daily profit and loss by fund and strategy",investment,"derived,eod,validated",19:30,critical,ETL Pipeline,daily-refresh
+risk_exposure.csv,"Risk exposure metrics by asset class and sector",risk,"derived,eod,bcbs239-critical",20:00,critical,ETL Pipeline,daily-refresh
+trade_analytics.csv,"Trade analytics with counterparty enrichment",trading,"derived,validated",real-time,high,ETL Pipeline,hourly-refresh

@@ -1,0 +1,7 @@
+domain_id,name,description
+investment,Investment,"Portfolio management, positions, and P&L data"
+trading,Trading,"Trade execution, orders, and counterparty data"
+risk,Risk Management,"Risk analytics, VaR, exposure monitoring"
+operations,Operations,"Settlement, reconciliation, back-office data"
+market_data,Market Data,"Prices, rates, indices, and reference data"
+compliance,Compliance,"Regulatory reporting and compliance data"

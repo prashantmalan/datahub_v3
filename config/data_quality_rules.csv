@@ -1,0 +1,21 @@
+rule_id,dataset_pattern,column,dimension,rule_type,rule_expression,threshold,severity,description
+R001,*,*,completeness,not_null,"{column} IS NOT NULL",100,critical,Column must not contain null values
+R002,*,*,completeness,not_empty,"{column} != ''",100,high,Column must not contain empty strings
+R003,*,*_id,uniqueness,unique,"{column} IS UNIQUE",100,critical,ID columns must be unique
+R004,*,*_date,validity,date_format,"DATE({column})",100,high,Date columns must be valid dates
+R005,*,*_amount,validity,numeric,"ISNUMERIC({column})",100,high,Amount columns must be numeric
+R006,*.csv,*,timeliness,freshness,"FILE_MODIFIED < 24h",100,high,Data must be less than 24 hours old
+R007,positions.*,quantity,validity,range,"quantity != 0",100,medium,Position quantity cannot be zero
+R008,positions.*,market_value,consistency,cross_field,"SIGN(quantity) = SIGN(market_value)",100,high,Market value sign must match quantity sign
+R009,trades.*,trade_date,timeliness,not_future,"trade_date <= CURRENT_DATE",100,critical,Trade date cannot be in the future
+R010,trades.*,notional,accuracy,reasonable_range,"notional BETWEEN -1e12 AND 1e12",100,high,Notional must be within reasonable bounds
+R011,securities.*,isin,conformity,isin_format,"REGEX(isin, '[A-Z]{2}[A-Z0-9]{10}')",100,critical,ISIN must follow ISO 6166 format
+R012,securities.*,security_type,conformity,allowed_values,"security_type IN ('EQUITY','BOND','OPTION','FUTURES','FX','SWAP')",100,high,Security type must be valid
+R013,market_data.*,price,accuracy,positive,"price > 0",100,critical,Price must be positive
+R014,market_data.*,price,accuracy,change_limit,"ABS(price_change_pct) < 50",95,high,Price change should not exceed 50%
+R015,*,*,completeness,row_count,"ROW_COUNT > 0",100,critical,Dataset must have at least one row
+R016,counterparties.*,lei,conformity,lei_format,"REGEX(lei, '[A-Z0-9]{20}')",100,high,LEI must be 20 alphanumeric characters
+R017,*pnl*,*,consistency,reconciliation,"SUM matches source",100,critical,P&L must reconcile to source systems
+R018,*,*_timestamp,validity,timezone,"HAS_TIMEZONE({column})",100,medium,Timestamps should include timezone
+R019,*,*,timeliness,sla,"LOAD_TIME < SLA_TIME",100,high,Data must be loaded before SLA deadline
+R020,*risk*,var_95,accuracy,statistical,"var_95 calculated correctly",100,critical,VaR calculation must be verified

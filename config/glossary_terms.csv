@@ -1,0 +1,20 @@
+term_id,name,definition,group
+nav,Net Asset Value (NAV),"Total value of fund assets minus liabilities, calculated daily after market close",portfolio_management
+aum,Assets Under Management (AUM),"Total market value of assets managed by the fund, including all vehicles and strategies",portfolio_management
+unrealized_pnl,Unrealized P&L,"Profit or loss on open positions that have not yet been closed",portfolio_management
+realized_pnl,Realized P&L,"Profit or loss from closed positions",portfolio_management
+market_value,Market Value,"Current value of a position calculated as quantity times current price",portfolio_management
+cost_basis,Cost Basis,"Original purchase price of a position including transaction costs",portfolio_management
+var,Value at Risk (VaR),"Maximum expected loss at a given confidence level over a time period",risk_management
+exposure,Exposure,"Total value at risk from a particular asset, sector, or counterparty",risk_management
+notional,Notional Value,"Face value or theoretical value of a derivative position",risk_management
+delta,Delta,"Sensitivity of option price to underlying asset price change",risk_management
+beta,Beta,"Measure of systematic risk relative to the market",risk_management
+sharpe_ratio,Sharpe Ratio,"Risk-adjusted return calculated as (return - risk-free rate) / volatility",risk_management
+isin,ISIN,"International Securities Identification Number - 12 character alphanumeric code",reference_data
+cusip,CUSIP,"Committee on Uniform Securities Identification Procedures - 9 character identifier",reference_data
+sedol,SEDOL,"Stock Exchange Daily Official List - 7 character UK security identifier",reference_data
+ticker,Ticker Symbol,"Short alphabetic symbol representing a publicly traded security",reference_data
+counterparty,Counterparty,"The other party in a financial transaction",trading
+fill_rate,Fill Rate,"Percentage of an order that has been executed",trading
+slippage,Slippage,"Difference between expected and actual execution price",trading

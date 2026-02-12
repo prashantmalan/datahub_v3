@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs (keep audit_logs/ but ignore contents)
+*.log
+logs/
+audit_logs/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data (can be regenerated)
+data/raw/*.csv
+data/processed/*.csv
+example_data/*.csv
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Great Expectations
+great_expectations/uncommitted/
+
+# Screenshots (can be regenerated)
+docs/screenshots/*.png
+docs/dq_dashboard.html
+
+# Keep .gitkeep files
+!.gitkeep

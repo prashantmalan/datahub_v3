@@ -1,0 +1,30 @@
+# DataHub Metadata Management SDK
+# Hedge Fund Data Governance Demo
+# ================================
+# Install with: pip install -r requirements.txt
+
+# Core DataHub SDK
+acryl-datahub[datahub-rest]>=0.12.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Sample Data Generation
+faker>=18.0.0
+
+# Console Output
+rich>=13.0.0
+
+# Documentation Generation
+python-docx>=0.8.11
+playwright>=1.40.0
+
+# HTTP Requests (for GraphQL)
+requests>=2.28.0
+
+# Optional: Data Quality (Great Expectations integration)
+# great-expectations>=0.18.0
+
+# Optional: Environment variables
+# python-dotenv>=1.0.0

@@ -1,0 +1,13 @@
+dataset_pattern,owner_id,owner_type,ownership_type,description
+securities.*,market-data-team,GROUP,TECHNICAL_OWNER,Market data team maintains security master
+market_data.*,market-data-team,GROUP,TECHNICAL_OWNER,Market data team maintains pricing
+positions.*,portfolio-management,GROUP,BUSINESS_OWNER,Portfolio management owns position data
+positions.*,data-engineering,GROUP,TECHNICAL_OWNER,Data engineering maintains position pipelines
+trades.*,trading-desk,GROUP,BUSINESS_OWNER,Trading desk owns trade data
+trades.*,data-engineering,GROUP,TECHNICAL_OWNER,Data engineering maintains trade pipelines
+counterparties.*,operations-team,GROUP,BUSINESS_OWNER,Operations owns counterparty data
+*pnl*,portfolio-management,GROUP,BUSINESS_OWNER,Portfolio management owns P&L data
+*risk*,risk-management,GROUP,BUSINESS_OWNER,Risk team owns risk analytics
+*exposure*,risk-management,GROUP,BUSINESS_OWNER,Risk team owns exposure data
+enriched_*,data-engineering,GROUP,TECHNICAL_OWNER,Data engineering maintains derived datasets
+daily_*,data-engineering,GROUP,TECHNICAL_OWNER,Data engineering maintains daily processes

@@ -1,0 +1,26 @@
+tag_name,description,category
+pii,Contains Personally Identifiable Information,data_classification
+sensitive,Contains sensitive business information,data_classification
+confidential,Restricted access - need to know basis,data_classification
+public,Can be shared externally,data_classification
+internal,Internal use only,data_classification
+raw,Source data with no transformations,data_layer
+staging,Intermediate processing layer,data_layer
+curated,Cleansed and validated data,data_layer
+derived,Calculated or aggregated data,data_layer
+book-of-record,Official source of truth,data_quality
+golden-copy,Master reference data,data_quality
+validated,Passed all quality checks,data_quality
+production,Production environment data,environment
+uat,User acceptance testing data,environment
+dev,Development environment data,environment
+daily-refresh,Updated once per day,refresh_frequency
+hourly-refresh,Updated every hour,refresh_frequency
+real-time,Streaming or near real-time data,refresh_frequency
+bcbs239-critical,Critical for BCBS 239 compliance,regulatory
+gdpr-relevant,Subject to GDPR requirements,regulatory
+sox-relevant,Subject to SOX requirements,regulatory
+mifid-relevant,Subject to MiFID II requirements,regulatory
+eod,End of day snapshot,timing
+intraday,Updated throughout the day,timing
+month-end,Month-end snapshot,timing
